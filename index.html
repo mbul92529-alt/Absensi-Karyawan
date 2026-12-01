@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OFFICEPULSE | Smart Attendance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark"><span></span><span></span><span></span></div><div><strong>OFFICE<span>PULSE</span></strong><small>SMART WORKFORCE</small></div></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-menu">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
+        <button class="nav-item" data-page="employees"><span class="nav-icon">♙</span>Data Karyawan <span class="nav-count" id="employeeNavCount">0</span></button>
+        <button class="nav-item" data-page="attendance"><span class="nav-icon">◷</span>Data Absensi</button>
+        <button class="nav-item" data-page="devices"><span class="nav-icon">⌁</span>Perangkat IoT</button>
+      </nav>
+      <div class="nav-label">HR MANAGEMENT</div>
+      <nav class="nav-menu">
+        <button class="nav-item" data-page="shifts"><span class="nav-icon">◫</span>Jadwal & Shift</button>
+        <button class="nav-item" data-page="leave"><span class="nav-icon">▣</span>Cuti & Izin <span class="nav-count warm">3</span></button>
+        <button class="nav-item" data-page="overtime"><span class="nav-icon">◴</span>Lembur</button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">▤</span>Laporan</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✦</div><strong>Butuh bantuan?</strong><p>Hubungi tim administrator untuk dukungan sistem.</p><button id="helpBtn">Pusat Bantuan ↗</button></div><div class="profile"><div class="avatar admin">AD</div><div class="profile-text"><strong>Admin Office</strong><small>Administrator</small></div><button class="more-btn" title="Menu">···</button></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="crumb">Dashboard</strong></div><div class="topbar-actions"><div class="date-chip">▣ <span id="topDate">—</span></div><button class="icon-btn" id="notificationBtn" aria-label="Notifikasi">♧<i></i></button><div class="avatar admin small-avatar">AD</div></div></header>
+      <section class="page-content" id="pageContent"></section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
